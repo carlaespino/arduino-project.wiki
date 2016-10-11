@@ -8,3 +8,4 @@ We will post our project ideas here.
 6. An alarm that changes the tone and volume depending on the temperature, sleeping hours and day of the week.
 7. A machine that press the keys of the keyboard with a voice recognizer.
 8. A reinterpretation of the mouse. With your eyes you control the cursor on the computer.
+9. Bike gadget that reports if the bike is turning.
