@@ -1,15 +1,20 @@
 int melodyduration = 120000;
+
 int melody = ;
+
 int brushing = 0;
+
 int speaker = 9;
 int smovement = 10;
 int hasbrushed = 0;
 int brushingrange = 43200000;
 
+
 void setup(){
      pinMode (smovement, INPUT);
      pinMode (speaker, OUTPUT);
 }
+
 
 void loop(){
 brushing=digitalRead(smovement);
