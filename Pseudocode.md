@@ -1,5 +1,3 @@
-# SONG'S CODE
-
 int melodyduration = 120000;
 int melody = ;
 int brushing = 0;
