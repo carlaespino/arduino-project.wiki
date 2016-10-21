@@ -46,7 +46,7 @@ if (has brushed){
 
 int time = millis();
 
-   if (time == brushingrange){
+   if (time >= brushingrange){
 
        change color and vibration
 }
