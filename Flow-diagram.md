@@ -1,1 +1,1 @@
-![Flow Diagram](github/arduino/flowdiagram.png).
+![Flow Diagram](https://github.com/carlaespino/arduino-project/blob/master/flowdiagram.png)
