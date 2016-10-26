@@ -1,4 +1,4 @@
-Some basic Git commands are:
+Here we have written the tomabrush pseudocode:
 ```
 git status
 git add
