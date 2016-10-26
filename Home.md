@@ -8,7 +8,7 @@ Here you can find all the information about our Arduino Project.
 [Description](https://github.com/carlaespino/arduino-project/wiki/Description-Tomabrush)
 
 
-### PROJECT DEVELOPMENT
+### Project development
 [Requirements](https://github.com/carlaespino/arduino-project/wiki/Requirements)
 
 [Flow Diagram](https://github.com/carlaespino/arduino-project/wiki/Flow-diagram)
