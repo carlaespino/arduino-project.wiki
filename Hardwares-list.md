@@ -13,3 +13,5 @@ Speaker
 Micro SD card
 
 Micro SD reader
+
+Battery
