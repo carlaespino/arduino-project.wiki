@@ -1,8 +1,8 @@
-Arduino uno
+Arduino mini
 
 Accelerometer
 
-Vibration motor
+Vibromotor (from mobile phone)
 
 Toothbrush
 
