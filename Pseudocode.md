@@ -10,10 +10,13 @@ Void loop(){
 if (StartButtonPressed==TRUE){
  Happy=1;
  if (millis()%10000==0){
-message: hello! let’s start brushing your teeth!!
+    PlayMp3Message: hello! let’s start brushing your teeth!!
 }
 }
+
+
 //--------------CHANGE STATE--------------//
+
 //Assign a happy and neutral start millis in order to count the HappyState and NeutralState active time     
  if (HappyState passa de 0 a 1){
 happystart = millis();
@@ -25,7 +28,7 @@ neutralstart = millis();
 
 //When it has been on HappyState for 3 hours straight change to NeutralState
 if(millis()-happystart = 3hores){
- happy =0;
+ Happy =0;
  Neutral=1;
 }
 //When it has been on NeutralState for 3 hours straight change to AngryState
@@ -36,51 +39,23 @@ if(millis()-neutralstart = 3hores){
 
 //----------BRUSHING CODE----------------//
 
-if (movement==true){
 
+if (movement==TRUE){
 
- 
-        	If (BRUSHING==TRUE){
+ Happy=1; //Change the state to happy when the kid takes the tomabrush
 
+     If (brushing==TRUE){
 
-	           Int lastcountingseconds=startcountingseconds;   
+	    int startBrushing=millis();   
                     	
-                    	If (laststartcountingseconds<startcountingseconds){
-                               	   Secondsbrushing=secondsbrushing+(laststartcountingseconds-startcountingseconds);
-                    	}
-                    	
-                    	If (Secondsbrushing>=120){
- 
-                               	HAPPYSTATE ON;
-                    	}
- 
-                    	If (secondsbrushing-3<lastsecondbrushing
- 	
-        	
-        	}
-
-
+                 If (millis()-startBrushing>=2min){
+                      Happy = 1;
 }
- 
-                    	for (int secondsbrushing; laststartcountingseconds<startcountingseconds;secondsbrushing++);
-                    	
-                    	        	If (lastsecondsbrushing-30<=secondsbrushing){
-                    	                    	ANGRYSTATE ON;
- 
-                    	                               	for (int secondsNObrushing; laststartcountingseconds<startcountingseconds;secondsNObrushing++){
- 
-                                                                   	if(lastsecondsNObrushing+5<lastsecondNObrushing){
- 
-                    	                               	        	Advice;
-                                                       	}
-                    	
- 
+                  If (millis()-startBrushing<2min){
+                      PlayMp3= You Should keep brushing your teeth!!
 
-
-
-
-
-
+      }
+}
 
 
 
