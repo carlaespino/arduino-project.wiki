@@ -1,64 +1,40 @@
 Here we have written the tomabrush pseudocode:
 ```
-Int startcountingdays=1;
-Int startcountingminutes=1;
-Int startcountingseconds=1;
-Int secondsBRUSHING=1;
-Int firstsecondbrushing=1;
- 
- 
+int Happy=0;
 Void setup() {
- 
-
 
 }
  
 Void loop(){
  
-if (start button pressed==true){
-¿! start arduino !? 
+if (StartButtonPressed==TRUE){
+ Happy=1;
  if (millis()%10000==0){
 message: hello! let’s start brushing your teeth!!
 }
 }
- 
-If (millis()%86400000==0){
- 
-numdays=numdays+1
+//--------------CHANGE STATE--------------//
+//Assign a happy and neutral start millis in order to count the HappyState and NeutralState active time     
+ if (HappyState passa de 0 a 1){
+happystart = millis();
 }
- 
-If (millis()%60000==0){
- 
-numminutes=numminutes+1
-}
- 
-If (millis()%1000==0){
- 
-Startcountingseconds++
-}
- 
- 
- 
- 
-        	if(HAPPYSTATE==TRUE){
- 
-                    	if(millis/startcountingdays==21600000){
- 
-                               	NEUTRALSTATE ON;
-                    	}
-        	}
- 
-        	if(NEUTRALSATE==TRUE){
 
-
-                    	if(millis/startcountingdays==43200000){
- 
-                               	ANGRYSTATE ON;
-                    	}
+ if (NeutralState passa de 0 a 1){
+neutralstart = millis();
 }
-}      	
- 
 
+//When it has been on HappyState for 3 hours straight change to NeutralState
+if(millis()-happystart = 3hores){
+ happy =0;
+ Neutral=1;
+}
+//When it has been on NeutralState for 3 hours straight change to AngryState
+if(millis()-neutralstart = 3hores){
+ Neutral = 0;
+ Angry=1;
+}
+
+//----------BRUSHING CODE----------------//
 
 if (movement==true){
 
@@ -109,18 +85,18 @@ if (movement==true){
 
 
 
-void angry(){
+if(Angry==1){
 rgb = red
 every hour claim for attention
 }
 
 
-void happy(){
+if(Happy==1){
 rgbled = yellow
 }
 
 
-void neutral(){
+if(Neutral==1){
 rgbled = nocolor
 }
 
