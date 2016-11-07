@@ -1,6 +1,6 @@
 Here we have written the tomabrush pseudocode:
 ```
-int Happy=0;
+
 Void setup() {
 
 }
@@ -61,18 +61,22 @@ if (movement==TRUE){
 
 
 if(Angry==1){
-rgb = red
-every hour claim for attention
+rgb = red;
+//claims for attention every hour and vibrates
+if(millis()%3600000==0){
+play mp3;
+adviseMessage;
+}
 }
 
 
 if(Happy==1){
-rgbled = yellow
+rgbled = yellow;
 }
 
 
 if(Neutral==1){
-rgbled = nocolor
+rgbled = nocolor;
 }
 
 ```
