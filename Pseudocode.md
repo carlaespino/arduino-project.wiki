@@ -13,8 +13,6 @@ Void loop() {
 PlayMp3Message: hello! let’s start brushing your teeth!!
     }
   }
-
-
   //--------------CHANGE STATE--------------//
 
   //Assign a happy and neutral start millis in order to count the HappyState and NeutralState active time
@@ -38,8 +36,6 @@ PlayMp3Message: hello! let’s start brushing your teeth!!
   }
 
   //----------BRUSHING CODE----------------//
-
-
   if (movement == TRUE) {
 
     Happy = 1; //Change the state to happy when the kid takes the tomabrush
@@ -57,9 +53,6 @@ PlayMp3Message: hello! let’s start brushing your teeth!!
       }
     }
 
-
-
-
     if (Angry == 1) {
       rgb = red;
       //claims for attention every hour and vibrates
@@ -69,11 +62,9 @@ PlayMp3Message: hello! let’s start brushing your teeth!!
       }
     }
 
-
     if (Happy == 1) {
       rgbled = yellow;
     }
-
 
     if (Neutral == 1) {
       rgbled = nocolor;
