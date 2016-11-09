@@ -9,8 +9,8 @@ Void loop() {
 
   if (StartButtonPressed == TRUE) {
     Happy = 1;
-    if (millis() % 10000 == 0) {
-PlayMp3Message: hello! let’s start brushing your teeth!!
+    if (millis() == 1000) { //After 1 second of starting the tomabrush
+      PlayMp3Message: hello! let’s start brushing your teeth!!
     }
   }
   //--------------CHANGE STATE--------------//
@@ -39,7 +39,7 @@ PlayMp3Message: hello! let’s start brushing your teeth!!
   if (movement == TRUE) {
 
     Happy = 1; //Change the state to happy when the kid takes the tomabrush
-
+  }
     If (brushing == TRUE) {
 
       int startBrushing = millis();
@@ -59,6 +59,7 @@ PlayMp3Message: hello! let’s start brushing your teeth!!
       if (millis() % 3600000 == 0) {
         play mp3;
         adviseMessage;
+        vibromotor=HIGH;
       }
     }
 
