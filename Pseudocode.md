@@ -7,10 +7,9 @@ Void setup() {
 
 Void loop() {
 
-  if (StartButtonPressed == TRUE) {
-    Happy = 1;
     if (millis() == 1000) { //After 1 second of starting the tomabrush
       PlayMp3Message: hello! let’s start brushing your teeth!!
+      Happy = 1;
     }
   }
   //--------------CHANGE STATE--------------//
