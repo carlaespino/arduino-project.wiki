@@ -22,3 +22,4 @@ Here you can find all the information about our Arduino Project.
 **Code development**
 
 [DfPlayer](https://github.com/carlaespino/arduino-project/wiki/DfPlayer)
+[Vibromotor](https://github.com/carlaespino/arduino-project/wiki/vibromotor)
