@@ -98,5 +98,3 @@ if (Neutral == 1) {
   brushingtime = 0;
   startBrushing = 0;
 }
-
-    ```
