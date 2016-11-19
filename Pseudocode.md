@@ -1,3 +1,4 @@
+´´´
 int led1 = 10;
 int led2 = 11;
 int state = 0; // happy 0 , neutral 1, angry 2
@@ -6,15 +7,6 @@ int startBrushing = 0;
 int brushingtime = 0;
 int startAngry;
 
-#include "SoftwareSerial.h"
-SoftwareSerial mySerial(10, 11);
-# define Start_Byte 0x7E
-# define Version_Byte 0xFF
-# define Command_Length 0x06
-# define End_Byte 0xEF
-# define Acknowledge 0x00 //Returns info with command 0x41 [0x01: info, 0x00: no info]
-
-# define ACTIVATED LOW
 
 boolean isPlaying = false;
 const int motorPin = 3; //vibration motor transistor is connected to pin 3
@@ -109,6 +101,5 @@ Void loop() {
     PlayMp3 = You Should keep brushing your teeth!!
   }
 
-
-
 }
+´´´
