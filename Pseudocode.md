@@ -73,11 +73,7 @@ Void loop() {
 
   //----------BRUSHING CODE----------------//
   
-  if (movement == 1) {
-    state = 0; //Change the state to happy when the kid takes the tomabrush
-  }
-
-  if (brushing == 1 && startBrushing == 0) {
+   if (brushing == 1 && startBrushing == 0) {
     startBrushing = millis();
   }
 
