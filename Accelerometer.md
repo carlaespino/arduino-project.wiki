@@ -52,5 +52,5 @@ void loop() {
   Serial.println(z);
 
   delay(100);//just here to slow down the serial output - Easier to read
-
+}
 ```
