@@ -101,7 +101,7 @@ void loop() {
       (lastz <= interval + z && lastz > z - interval)) {
 
     if (millis() % 50 == 0) {
-      Serial.println("quiet ");
+      Serial.println("quiet");
     }
   } else {
     if (millis() % 50 == 0) {
