@@ -12,7 +12,6 @@ const int zPin = A3;
 int minVal = 265;
 int maxVal = 402;
 
-
 //to hold the caculated values
 double x;
 double y;
@@ -22,7 +21,6 @@ double z;
 void setup() {
   Serial.begin(9600);
 }
-
 
 void loop() {
 
