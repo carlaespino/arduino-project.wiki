@@ -1,4 +1,4 @@
-Arduino mini
+Arduino nano
 
 Accelerometer
 
