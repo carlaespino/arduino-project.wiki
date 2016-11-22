@@ -4,30 +4,24 @@ int led1 = 10;
 int led2 = 11;
 int state = 0; // happy 0 , neutral 1, angry 2
 int vibromotor;
-int startBrushing = 0;
+int start = 0;
 int brushingtime = 0;
 int startAngry;
-
 
 boolean isPlaying = false;
 const int motorPin = 3; //vibration motor transistor is connected to pin 3
 
 int h6 = 6 * 60 * 60 * 1000;
 int m30 = 30 * 60 * 1000;
+int m2 = 2 * 60 * 1000;
 
 Void setup() {
   pinMode(led1, OUTPUT);
   pinMode(led2, OUTPUT);
 
   mySerial.begin (9600);
-  delay(1000);
-  playFirst();
-  isPlaying = true;
 
-  if (millis() == 1000) { //After 1 second of starting the tomabrush
-    //PlayMp3Message: hello! let’s start brushing your teeth!!
-    Happy = 1;
-  }
+  //PlayMp3Message: hello! let’s start brushing your teeth!!;
 
 }
 
@@ -39,6 +33,14 @@ Void loop() {
 
   if (millis() % h6 == 0) { //Every 6 hours change the state from happy to angry. It will stay angry until the kid brushes his teeth.
     state++;
+  }
+  if (state == 0) { //happy state
+    digitalWrite(led1 = HIGH);
+    digitalWrite(led2 = LOW);
+  }
+  if (state == 1) { //neutral state
+    digitalWrite(led2 = LOW);
+    digitalWrite(led1 = LOW);
   }
 
   if (state == 2) { //angry state
@@ -52,50 +54,43 @@ Void loop() {
       delay (1000); //delay one second
       digitalWrite (motorPin, LOW);
     }
-    if (millis() - startAngry == 10800000 /*3hours*/) {
-      brushingtime = 0;
-      startBrushing = 0;
-    }
   }
-
-  if (state == 0) { //happy state
-    digitalWrite(led1 = HIGH);
-    digitalWrite(led2 = LOW);
-
-  }
-
-  if (state == 1) { //neutral state
-    digitalWrite(led2 = LOW);
-    digitalWrite(led1 = LOW);
-    brushingtime = 0;
-    startBrushing = 0;
+  
+  //----------CHECK MOTION----------------//
+  ReadAccel();
+  if (
+    (x < 400 && x > 250) &&
+    (y < 400 && y > 250) &&
+    (z < 220 && z > 200)) {
+    brushing = 0;
+  } else {
+    brushing = 1;
   }
 
   //----------BRUSHING CODE----------------//
-  
-   if (brushing == 1 && startBrushing == 0) {
-    startBrushing = millis();
+
+  if (brushing == 1 && lastbrushing == 0) {
+    start = millis();
   }
 
   if (brushing == 1) {
-    if (millis() % 100 == 0) {
-      brushingtime = startBrushing++;
+
+    if (millis() - start >= m2) {
+      state = 0;
+      //Stop music;
+      //Play mp3 = Nice job!;
+    } else {
+      //play music;
     }
-    Play music;
+
   }
 
-  if (brushingtime - startBrushing >= 120000) {
-    Happy = 1;
-    Stop music;
-    Play mp3 = Nice job!;
-  }
+  if (brushing == 0 && lastbrushing == 1) {
+    if (millis() - start < m2) {
+      state = 2;
+      //Play mp3 = You should keep brushing your teeth!;
+    }
 
-  if (millis() - startBrushing = 60000 && brushingtime - startBrushing <= 30000) {
-    PlayMp3 = You Should keep brushing your teeth!!
-  }
-
-  if (millis() - startBrushing = 120000 && brushingtime - startBrushing <= 95000) {
-    PlayMp3 = You Should keep brushing your teeth!!
   }
 
 }
