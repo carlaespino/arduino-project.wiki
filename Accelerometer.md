@@ -134,7 +134,7 @@ void ReadAccel() {
 }
 ```
 
-We have tried reading the accelerometer with a smoothing code in order to avoid the noise or erratic reads of the sensor. Here you have the [link](https://www.arduino.cc/en/Tutorial/Smoothing) to the code.
+We have tried reading the accelerometer with a smoothing code in order to avoid the noise or erratic reads of the sensor. Here you have the [link](https://www.arduino.cc/en/Tutorial/Smoothing) to the original code. Here you can see the adaptation of the code in order to make it work for our project with a 3 axis accelerometer.
 
 ```c
 
