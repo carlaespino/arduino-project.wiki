@@ -168,10 +168,16 @@ We have tried reading the accelerometer with a smoothing code in order to avoid 
 // use this value to determine the size of the readings array.
 const int numReadings = 10;
 
-int readings[numReadings];      // the readings from the analog input
+int readingsx[numReadings];      // the readings from the analog input
+int readingsy[numReadings];      
+int readingsz[numReadings];    
 int readIndex = 0;              // the index of the current reading
-int total = 0;                  // the running total
-int average = 0;                // the average
+int totalx = 0;                  // the running total
+int averagex = 0;                // the average
+int totaly = 0;                  // the running total
+int averagey = 0;                // the average
+int totalz = 0;                  // the running total
+int averagez = 0;                // the average
 
 int acelx = A3;
 int acely = A2;
@@ -183,17 +189,25 @@ void setup() {
   Serial.begin(9600);
   // initialize all the readings to 0:
   for (int thisReading = 0; thisReading < numReadings; thisReading++) {
-    readings[thisReading] = 0;
+    readingsx[thisReading] = 0;
+    readingsy[thisReading] = 0;
+    readingsz[thisReading] = 0;
   }
 }
 
 void loop() {
   // subtract the last reading:
-  total = total - readings[readIndex];
+  totalx = totalx - readingsx[readIndex];
+  totaly = totaly - readingsy[readIndex];
+  totalz = totalz - readingsz[readIndex];
   // read from the sensor:
-  readings[readIndex] = analogRead(acelx);
+  readingsx[readIndex] = analogRead(acelx);
+  readingsy[readIndex] = analogRead(acely);
+  readingsz[readIndex] = analogRead(acelz);
   // add the reading to the total:
-  total = total + readings[readIndex];
+  totalx = totalx + readingsx[readIndex];
+  totaly = totaly + readingsy[readIndex];
+  totalz = totalz + readingsz[readIndex];
   // advance to the next position in the array:
   readIndex = readIndex + 1;
 
@@ -201,14 +215,16 @@ void loop() {
   if (readIndex >= numReadings) {
     // ...wrap around to the beginning:
     readIndex = 0;
-    Serial.print(average);
-    if (abs(average - 355) > 10)
+    Serial.print(averagey);
+    if (abs(averagex - 332) > 10)
       Serial. print("  !!!!!!!");
     Serial.println(" ");
   }
 
   // calculate the average:
-  average = total / numReadings;
+  averagex = totalx / numReadings;
+  averagey = totaly / numReadings;
+  averagez = totalz / numReadings;
   // send it to the computer as ASCII digits
 
   delay(10);        // delay in between reads for stability
