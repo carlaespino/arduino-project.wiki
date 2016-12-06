@@ -1,11 +1,11 @@
 In this page you can find the pseudocode we have developed for the Tomabrush project.
 The code is divided in 3 main code blocks which are: change state, check motion and brushing.
 
-The change state code consists on a code to change the state of the Tomabrush every 6 hours. We have established 3 states (happy, neutral and angry) which correspond to a value (0,1 and 2). When it gets to angry state it won't change its state until the kid brushes his teeth.
+The change state code consists on a code that changes the state of the Tomabrush every 6 hours. We have established 3 states (happy, neutral and angry) which correspond to a value (0, 1 and 2). It starts from happy to angry passing by neutral state. When it gets to angry state it won't change its state until the kid brushes his teeth.
 
-The check motion code consists on the code part that will read the accelerometer values and check if the kid is brushing his teeth.
+The check motion code consists on the code part that reads the accelerometer values and checks if the kid is brushing his teeth.
 
-The brushing code is the part of the code that plays the song while the kid is brushing his teeth and counts the brushing time.
+The brushing code is the part of the code that plays the song while the kid is brushing his teeth and counts the brushing time to check if the kid has brushed his teeth properly during 2 minutes.
 
 ```c
 
