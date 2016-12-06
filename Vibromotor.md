@@ -6,15 +6,13 @@
   
   This code is in the public domain.
 
+  Code copied from the Arduino Cookbook by Michael Margolis 
+  
+  created 2013
+  By Michael Margolis
   modified 6 Dic 2016
   by Hans Lopez, Margalida Rius and Carla Espino
 
-        Copyright:	DFRobot
- 	name:		DFPlayer_Mini_Mp3 sample code
- 	Author:		lisper <lisper.li@dfrobot.com>
- 	Date:		2014-05-30
- 	Description:	connect DFPlayer Mini by SoftwareSerial, this code is test on Uno
- 			Note: the mp3 files must put into mp3 folder in your tf card
 */
 
 /*
