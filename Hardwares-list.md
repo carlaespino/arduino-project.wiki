@@ -1,17 +1,15 @@
-Arduino nano
+[Arduino nano] (http://eud.dx.com//product/mini-usb-nano-3-0-atmega328p-development-board-parts-for-arduino-844441217)
 
-Accelerometer
+[Accelerometer] (https://www.amazon.es/gp/product/B0151FTSGK/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
 
-Vibromotor (from mobile phone)
+Vibromotor (from samsung galaxy SIII mini)
 
-Toothbrush
+Toothbrush 
 
-RGB Led
+Yellow and Red leds
 
-Speaker (from mobile phone)
+Speaker (from samsung galaxy SIII mini)
 
 Micro SD card
 
 [DfPlayer Mp3] (https://www.amazon.es/dp/B015E8KKZW/ref=pe_386191_124256311_TE_dp_1)
-
-Battery
