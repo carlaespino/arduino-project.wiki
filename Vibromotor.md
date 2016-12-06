@@ -15,11 +15,6 @@
 
 */
 
-/*
-  vibrate sketch
-  vibrate for one second every minute
-*/
-
 const int motorPin = 3; //vibration motor transistor is connected to pin 3
 
 void setup() {
@@ -27,8 +22,8 @@ void setup() {
 }
 
 void loop() {
-  digitalWrite (motorPin, HIGH); //vibrate
+  digitalWrite (motorPin, HIGH); //vibration on
   delay (1000); //delay one second
-  digitalWrite (motorPin, LOW);
+  digitalWrite (motorPin, LOW); // vibration off
   delay (5000); //wait 5 seconds
 ```
