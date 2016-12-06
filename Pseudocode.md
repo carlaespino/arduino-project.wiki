@@ -1,3 +1,6 @@
+In this page you can find the pseudocode we have developed for the Tomabrush project.
+The code is divided in 3 main code blocks which are: change state, check motion and brushing code. First of all, the change state code consists on a code to change the state of the Tomabrush every 6 hours. We have established 3 states (happy, neutral and angry) which correspond to a value (0,1 and 2). 
+
 ```c
 
 int led1 = 10;
