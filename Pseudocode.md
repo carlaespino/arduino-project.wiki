@@ -57,42 +57,27 @@ Void loop() {
   }
   
   //----------CHECK MOTION----------------//
-  ReadAccel();
-  if (
-    (x < 400 && x > 250) &&
-    (y < 400 && y > 250) &&
-    (z < 220 && z > 200)) {
-    brushing = 0;
-  } else {
-    brushing = 1;
-  }
+
+  Read Accelerometer to assign a brushing value (0 or 1)
 
   //----------BRUSHING CODE----------------//
 
-  if (brushing == 1 && lastbrushing == 0) {
+  if (start brushing) {
     start = millis();
   }
-
   if (brushing == 1) {
-
-    if (millis() - start >= m2) {
-      state = 0;
+  if (millis() - start >= m2) {
+      state = 0; //change to happy state
       //Stop music;
       //Play mp3 = Nice job!;
-    } else {
-      //play music;
     }
-
   }
-
-  if (brushing == 0 && lastbrushing == 1) {
+  if (stopbrushing) {
     if (millis() - start < m2) {
       state = 2;
       //Play mp3 = You should keep brushing your teeth!;
     }
-
+   }
   }
-
-}
 
 ```
