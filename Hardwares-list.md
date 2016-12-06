@@ -8,7 +8,7 @@ Toothbrush
 
 Yellow and Red leds
 
-Speaker (from samsung galaxy SIII mini)
+Speaker (from samsung galaxy SIII mini). The speaker reproduce the sounds of Tomabrush: songs and voice messages.
 
 Micro SD card
 
