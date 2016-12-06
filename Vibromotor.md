@@ -32,5 +32,5 @@ void loop() {
   digitalWrite (motorPin, HIGH); //vibrate
   delay (1000); //delay one second
   digitalWrite (motorPin, LOW);
-  delay (5000); //wait 59 seconds
+  delay (5000); //wait 5 seconds
 ```
