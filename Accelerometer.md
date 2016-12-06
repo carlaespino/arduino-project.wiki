@@ -46,9 +46,9 @@ int averagey = 0;                // the average (y axis)
 int totalz = 0;                  // the running total (z axis)
 int averagez = 0;                // the average (z axis)
 
-int acelx = A3;                  // we connect the x pin to A3 pin 
+int acelx = A1;                  // we connect the x pin to A3 pin 
 int acely = A2;                  // we connect the y pin to A2 pin 
-int acelz = A1;                  // we connect the x pin to A1 pin 
+int acelz = A3;                  // we connect the x pin to A1 pin 
 
 
 void setup() {
