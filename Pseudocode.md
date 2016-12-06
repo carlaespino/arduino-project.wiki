@@ -23,9 +23,7 @@ int m2 = 2 * 60 * 1000;
 Void setup() {
   pinMode(led1, OUTPUT);
   pinMode(led2, OUTPUT);
-  mySerial.begin (9600);
   //PlayMp3Message: hello! let’s start brushing your teeth!!;
-
 }
 
 Void loop() {
@@ -50,8 +48,7 @@ Void loop() {
     digitalWrite(led2 = HIGH);
     digitalWrite(led1 = LOW);
     //claims for attention every hour and vibrates
-    if (millis() % 3600000 == 0) {
-      play mp3;
+    if (millis() % m30 == 0) {
       adviseMessage;
       digitalWrite (motorPin, HIGH); //vibrate
       delay (1000); //delay one second
