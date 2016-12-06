@@ -4,16 +4,16 @@
 
 Vibromotor (from samsung galaxy SIII mini)
 
-Toothbrush 
+Toothbrush. It is used a conventional toothbrush to take the top with which the child brushes. The part of the handle will not be used because it is necessary to have a structure where we hide the whole system.
 
 Yellow and Red leds. We use two different LEDs in order to differentiate the happy and angry states of Tomabrush.
 
 Speaker (from samsung galaxy SIII mini). The speaker reproduce the sounds of Tomabrush: songs and voice messages.
 
-Micro SD card
+Micro SD card. We use it to play the desired sounds, which have been recorded previously.
 
 [DfPlayer Mp3] (https://www.amazon.es/dp/B015E8KKZW/ref=pe_386191_124256311_TE_dp_1)
 
-Cables
+Cables, which allow to connect the whole circuit
 
-3D printed model
+3D printed model. It is designed to have the appropriate shape for the product. In addition, serves as the handle while hiding the whole circuit.
