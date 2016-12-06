@@ -6,7 +6,7 @@ Vibromotor (from samsung galaxy SIII mini)
 
 Toothbrush 
 
-Yellow and Red leds
+Yellow and Red leds. We use two different LEDs in order to differentiate the happy and angry states of Tomabrush.
 
 Speaker (from samsung galaxy SIII mini). The speaker reproduce the sounds of Tomabrush: songs and voice messages.
 
