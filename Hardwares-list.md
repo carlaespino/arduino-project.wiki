@@ -1,4 +1,4 @@
-[Arduino nano] (http://eud.dx.com//product/mini-usb-nano-3-0-atmega328p-development-board-parts-for-arduino-844441217). Considering the size of the Tomabrusg product, we considered appropriate and necessary to use the Arduino nano. 
+[Arduino nano] (http://eud.dx.com//product/mini-usb-nano-3-0-atmega328p-development-board-parts-for-arduino-844441217). Considering the size of the Tomabrush product, we considered appropriate and necessary to use the Arduino nano: its dimentions are 4.5 cm x 1.8 cm x 0.8 cm.
 
 [Accelerometer] (https://www.amazon.es/gp/product/B0151FTSGK/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
 
