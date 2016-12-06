@@ -19,4 +19,4 @@ Here's a list of all the material we have used to develop the Tomabrush prototyp
 
 **Cables**, which allow to connect the whole circuit
 
-**3D printed model**. It is designed to have the appropriate shape for the product. In addition, serves as the handle while hiding the whole circuit.
+**3D printed model**. It is designed to have the appropriate shape for the product. In addition, serves as the handle while hiding the whole circuit. In the following [link](https://github.com/carlaespino/arduino-project/tree/master/3D) you can download the files to 3D-print the model we have used to add the circuit to a toothbrush.
