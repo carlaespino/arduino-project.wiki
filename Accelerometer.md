@@ -104,6 +104,8 @@ void loop() {
 In order to understand better the structure of this code we have drawn a diagram. By this diagram we can see how the code saves the analog input (or another sensor) to an array -which in this example has a capacity of 10 values from position 0 to 10- and when it gets to the last position calculates the average of all the values saved in the array. This helps us avoid the erratic readings of the sensors. We have found a very detailed explanation of the original code from the Arduino Site here in this [tutorial](https://programmingelectronics.com/tutorial-23-smoothing-data-old-version/).
 
 **DIAGRAMM**
+
 ![Accelerometer Connection Diagram](https://github.com/carlaespino/arduino-project/blob/master/esquemas/accelerometer.png)
+
 **By testing the code a few times attaching the accelerometer to a toothbrush we have decided to dismiss the z axis input and we have improved the code. **
 
