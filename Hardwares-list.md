@@ -13,3 +13,7 @@ Speaker (from samsung galaxy SIII mini)
 Micro SD card
 
 [DfPlayer Mp3] (https://www.amazon.es/dp/B015E8KKZW/ref=pe_386191_124256311_TE_dp_1)
+
+Cables
+
+3D printed model
