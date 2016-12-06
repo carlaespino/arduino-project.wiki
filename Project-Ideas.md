@@ -1,4 +1,4 @@
-We will post our project ideas here.
+Before we decided that we want to create Tomabrush, we made a brainstorming looking for project ideas. Here are the ideas that we initially had.
 
 1. A rolling ball for a hamster that can't go away from you. It can only move around a fixed perimeter.
 **1.1(bis).** There's a mouse that has to live in the same house as a cat. It's really dangerous so we want to develop a pet carrier that works as a refuge with the liberty of moving around all the house. If the cat is near the carrier it covers up so that the cat can't see the mouse. The owner has to put a collar with a gps so that the cat's position can be controlled.
