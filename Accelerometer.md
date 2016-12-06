@@ -35,26 +35,26 @@ We have tried reading the accelerometer with a smoothing code in order to avoid 
 // use this value to determine the size of the readings array.
 const int numReadings = 10;
 
-int readingsx[numReadings];      // the readings from the analog input
+int readingsx[numReadings];      // array where we save the readings from the analog input
 int readingsy[numReadings];      
 int readingsz[numReadings];    
-int readIndex = 0;              // the index of the current reading
-int totalx = 0;                  // the running total
-int averagex = 0;                // the average
-int totaly = 0;                  // the running total
-int averagey = 0;                // the average
-int totalz = 0;                  // the running total
-int averagez = 0;                // the average
+int readIndex = 0;               // the index of the current reading
+int totalx = 0;                  // the running total (x axis)
+int averagex = 0;                // the average (x axis)
+int totaly = 0;                  // the running total (y axis)
+int averagey = 0;                // the average (y axis)
+int totalz = 0;                  // the running total (z axis)
+int averagez = 0;                // the average (z axis)
 
-int acelx = A3;
-int acely = A2;
-int acelz = A1;
+int acelx = A3;                  // we connect the x pin to A3 pin 
+int acely = A2;                  // we connect the y pin to A2 pin 
+int acelz = A1;                  // we connect the x pin to A1 pin 
 
 
 void setup() {
-  // initialize serial communication with computer:
+  // initialize serial communication with computer
   Serial.begin(9600);
-  // initialize all the readings to 0:
+  // initialize all the readings to 0
   for (int thisReading = 0; thisReading < numReadings; thisReading++) {
     readingsx[thisReading] = 0;
     readingsy[thisReading] = 0;
@@ -63,15 +63,15 @@ void setup() {
 }
 
 void loop() {
-  // subtract the last reading:
+  // subtract the last reading to the total
   totalx = totalx - readingsx[readIndex];
   totaly = totaly - readingsy[readIndex];
   totalz = totalz - readingsz[readIndex];
-  // read from the sensor:
+  // read from the sensor (accelerometer)
   readingsx[readIndex] = analogRead(acelx);
   readingsy[readIndex] = analogRead(acely);
   readingsz[readIndex] = analogRead(acelz);
-  // add the reading to the total:
+  // add the reading to the total
   totalx = totalx + readingsx[readIndex];
   totaly = totaly + readingsy[readIndex];
   totalz = totalz + readingsz[readIndex];
@@ -82,19 +82,28 @@ void loop() {
   if (readIndex >= numReadings) {
     // ...wrap around to the beginning:
     readIndex = 0;
+   // calculate the average 
+  // (only when it gets to the end of the array)
+      averagex = totalx / numReadings;
+      averagey = totaly / numReadings;
+      averagez = totalz / numReadings;
+   // print the values
+    Serial.print("X");
+    Serial.print(averagex);
+    Serial.print("Y");
     Serial.print(averagey);
-    if (abs(averagex - 332) > 10)
-      Serial. print("  !!!!!!!");
-    Serial.println(" ");
+    Serial.print("Z");
+    Serial.print(averagez);
+
   }
-
-  // calculate the average:
-  averagex = totalx / numReadings;
-  averagey = totaly / numReadings;
-  averagez = totalz / numReadings;
-  // send it to the computer as ASCII digits
-
   delay(10);        // delay in between reads for stability
 }
 
 ``` 
+
+In order to understand better the structure of this code we have drawn a diagram. By this diagram we can see how the code saves the analog input (or another sensor) to an array -which in this example has a capacity of 10 values from position 0 to 10- and when it gets to the last position calculates the average of all the values saved in the array. This helps us avoid the erratic readings of the sensors. We have found a very detailed explanation of the original code from the Arduino Site here in this [tutorial](https://programmingelectronics.com/tutorial-23-smoothing-data-old-version/).
+
+**DIAGRAMM**
+
+**By testing the code a few times attaching the accelerometer to a toothbrush we have decided to dismiss the z axis input and we have improved the code. **
+
