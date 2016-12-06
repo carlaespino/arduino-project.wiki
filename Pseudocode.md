@@ -5,10 +5,6 @@ int led2 = 11;
 int state = 0; // happy 0 , neutral 1, angry 2
 int vibromotor;
 int start = 0;
-int brushingtime = 0;
-int startAngry;
-
-boolean isPlaying = false;
 const int motorPin = 3; //vibration motor transistor is connected to pin 3
 
 int h6 = 6 * 60 * 60 * 1000;
@@ -18,9 +14,7 @@ int m2 = 2 * 60 * 1000;
 Void setup() {
   pinMode(led1, OUTPUT);
   pinMode(led2, OUTPUT);
-
   mySerial.begin (9600);
-
   //PlayMp3Message: hello! let’s start brushing your teeth!!;
 
 }
