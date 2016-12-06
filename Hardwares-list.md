@@ -2,7 +2,7 @@
 
 [**Accelerometer**] (https://www.amazon.es/gp/product/B0151FTSGK/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1). In order to develop the main function of the product (control if the child properly brushed their teeth) we have incorporate a vibromotor. It allows us to detect when the brush is moving in order to know if the brushed for two minutes or not.
 
-**Vibromotor** (from samsung galaxy SIII mini)
+**Vibromotor** (from samsung galaxy SIII mini). In order to inform the child we use the vibromotor. It makes Tomabrush vibrate when it's angry and when the kid stop cleaning.
 
 **Toothbrush**. It is used a conventional toothbrush to take the top with which the child brushes. The part of the handle will not be used because it is necessary to have a structure where we hide the whole system.
 
