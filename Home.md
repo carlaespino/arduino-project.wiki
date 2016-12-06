@@ -12,7 +12,7 @@ The project is divided into the following phases. First, the phase of ideation, 
 
 [Project Ideas](https://github.com/carlaespino/arduino-project/wiki/Project-Ideas)
 
-[Description](https://github.com/carlaespino/arduino-project/wiki/Description-Tomabrush)
+[Project Description](https://github.com/carlaespino/arduino-project/wiki/Description-Tomabrush)
 
 
 **Project development**
