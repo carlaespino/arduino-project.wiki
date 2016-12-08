@@ -4,6 +4,8 @@ Here you have an image from [this website](https://www.dfrobot.com/wiki/index.ph
 
 ![DfPlayer](https://github.com/carlaespino/arduino-project/blob/master/dfplayer.png)
 
+### MP3 Player code with buttons
+
 Here you can read one code that we tried which uses a dfplayer, a speaker and 3 buttons to play or pause the music and change to the previous or next song. We got downloaded this code from [this website](http://educ8s.tv/arduino-mp3-player/) which has a video tutorial that shows you how to wire every component used.
 
 ```c
@@ -122,6 +124,9 @@ void execute_CMD(byte CMD, byte Par1, byte Par2)
   }
 }
 ```
+
+### Using the DFPlayer_Mini_Mp3 Library
+
 Tomabrush required to select which mp3 file we want to play and we weren't able to figure out how to do it with this code so we looked for other examples. We found a library that has lots of pre-coded functions such as play(filenumber), pause(), playnext(), etc which is very easy to use; you can download it in this [link](https://github.com/DFRobot/DFPlayer-Mini-mp3). Once you have downloaded the library you have to unzip the folder and save it in /Arduino/libraries. Then you just have to close and open arduino again. 
 
 In order to include the library in your code you just have to do it going to program/includelibrary or writing this
