@@ -32,3 +32,6 @@ The project is divided into the following phases. First, the phase of ideation, 
 [Vibromotor](https://github.com/carlaespino/arduino-project/wiki/vibromotor)
 
 [Accelerometer](https://github.com/carlaespino/arduino-project/wiki/accelerometer)
+
+**Conclusions**
+https://github.com/carlaespino/arduino-project/wiki/Conclusions
