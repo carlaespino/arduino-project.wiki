@@ -138,8 +138,8 @@ In order to include the library in your code you just have to do it going to pro
 #include <DFPlayer_Mini_Mp3.h>
 
 ```
-### How to save the mp3 files in the MICROSD card
+##### How to save the mp3 files in the MICROSD card
 
 You have to create a folder named "mp3" and save the files with this codification "0001.mp3", "0002.mp3", etc.
 
-### Connection Diagram
+##### Connection Diagram
