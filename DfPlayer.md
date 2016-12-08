@@ -123,6 +123,7 @@ void execute_CMD(byte CMD, byte Par1, byte Par2)
 }
 ```
 Tomabrush required to select which mp3 file we want to play and we weren't able to figure out how to do it with this code so we looked for other examples. We found a library that has lots of pre-coded functions such as play(filenumber), pause(), playnext(), etc which is very easy to use; you can download it in this [link](https://github.com/DFRobot/DFPlayer-Mini-mp3). Once you have downloaded the library you have to unzip the folder and save it in /Arduino/libraries. Then you just have to close and open arduino again. 
+
 In order to include the library in your code you just have to do it going to program/includelibrary or writing this
 
 ```c
