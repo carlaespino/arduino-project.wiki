@@ -183,4 +183,4 @@ void ReadAccel() {
 }
 
 ```
-
+![Readaccel() Diagram](https://github.com/carlaespino/arduino-project/blob/master/esquemas/averagetotal.png)
