@@ -1,13 +1,15 @@
 In order to play mp3 files with Arduino we have incorporated a module with a simplified output directly to the speaker. Also you can add buttons and other devices to control it.  
 Before getting to the final code we have tried different codes that you can see below. 
-Here you have an image from [this website (https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299#GetStarted_example_in_the_library) that shows which is the position of all the pins of the module. For our application we just use: the spk_1, spk_2 to connect the speaker; the gnd, the VCC as the input voltage to connect it to the 5 volts arduino pin and 
+Here you have an image from [this website](https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299#GetStarted_example_in_the_library) that shows which is the position of all the pins of the module. For our application we just use: the spk_1, spk_2 to connect the speaker; the gnd, the VCC as the input voltage to connect it to the 5 volts arduino pin and RX and TX which are the serial output pins. 
+
 ![DfPlayer](https://github.com/carlaespino/arduino-project/blob/master/dfplayer.png)
 
-We have followed this [tutorial](http://educ8s.tv/arduino-mp3-player) in order to connect correctly the module with Arduino and write the code.
-
-
+Here you can read one code that we tried which uses a dfplayer, a speaker and 3 buttons to play or pause the music and change to the previous or next song. We got downloaded this code from [this website](http://educ8s.tv/arduino-mp3-player/) which has a video tutorial that shows you how to wire every component used.
 
 ```
+code from
+http://educ8s.tv/arduino-mp3-player/
+
 #include "SoftwareSerial.h"
 SoftwareSerial mySerial(10, 11);
 # define Start_Byte 0x7E
@@ -119,4 +121,12 @@ void execute_CMD(byte CMD, byte Par1, byte Par2)
     mySerial.write( Command_line[k]);
   }
 }
+```
+Tomabrush required to select which mp3 file we want to play and we weren't able to figure out how to do it with this code so we looked for other examples. We found a library that has lots of pre-coded functions such as play(filenumber), pause(), playnext(), etc which is very easy to use; you can download it in this [link](https://github.com/DFRobot/DFPlayer-Mini-mp3). Once you have downloaded the library you have to unzip the folder and save it in /Arduino/libraries. Then you just have to close and open arduino again. 
+In order to include the library in your code you just have to do it going to program/includelibrary or writing this
+
+```c
+
+#include <DFPlayer_Mini_Mp3.h>
+
 ```
