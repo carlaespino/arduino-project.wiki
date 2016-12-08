@@ -33,4 +33,6 @@ The project is divided into the following phases. First, the phase of ideation, 
 
 [Accelerometer](https://github.com/carlaespino/arduino-project/wiki/accelerometer)
 
+**Implementation Phase**
+
 [**Conclusions**](https://github.com/carlaespino/arduino-project/wiki/Conclusions)
