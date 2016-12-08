@@ -1,7 +1,11 @@
-In order to play mp3 files with Arduino we have incorporated a module with a simplified output directly to the speaker.
+In order to play mp3 files with Arduino we have incorporated a module with a simplified output directly to the speaker. Also you can add buttons and other devices to control it.  
+Before getting to the final code we have tried different codes that you can see below. 
+Here you have an image from [this website (https://www.dfrobot.com/wiki/index.php/DFPlayer_Mini_SKU:DFR0299#GetStarted_example_in_the_library) that shows which is the position of all the pins of the module. For our application we just use: the spk_1, spk_2 to connect the speaker; the gnd, the VCC as the input voltage to connect it to the 5 volts arduino pin and 
+![DfPlayer](https://github.com/carlaespino/arduino-project/blob/master/dfplayer.png)
+
 We have followed this [tutorial](http://educ8s.tv/arduino-mp3-player) in order to connect correctly the module with Arduino and write the code.
 
-![DfPlayer](https://github.com/carlaespino/arduino-project/blob/master/dfplayer.png)
+
 
 ```
 #include "SoftwareSerial.h"
