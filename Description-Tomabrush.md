@@ -12,10 +12,9 @@ In addition, the timing serves to change the state of the Tomabrush, which chang
 ![Drawing](https://github.com/carlaespino/arduino-project/blob/b3e9f985f4814f0fa6f74466c8384f20419fb017/Escanear%201petit.jpg)
 
 
-
+Finally, another product main function is exercised by the vibromotor. Thanks to vibromotor Tomabush can vibrate when it is in the angry state, in order to catch the kid attention. Here we have a drawing where you can see the product shape and the different components that are placed inside.
 
 
 ![Drawing](https://github.com/carlaespino/arduino-project/blob/710e8dfcc4f7dff9501bdd3cf9bd6b730c097488/Escanearpetit.jpg)
-
 
 
