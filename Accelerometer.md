@@ -127,4 +127,60 @@ ystaticval = analogRead(acely);
 
 In order to get a more reliable input of the toothbrush movement we have decided to make an average of the movement input. Now we want to check if there is brushing movement so we have made an array where we keep the movement values (40) and make an average every time the array ends (we get the average value every 400 milliseconds: we read the analog input every 10 millis and the array has 40 numbers). If we get a value higher than 0.5 (we have read more than 20 --> movement = 1) we can say there is brushing movement, we change the brushing variable value to 1. 
 
+```c
+void ReadAccel() {
+  if (millis () % 10 == 0) {
+    // subtract the last reading:
+    totalx = totalx - readingsx[readIndex];
+    totaly = totaly - readingsy[readIndex];
+    totalMov = totalMov - readingsMov[readIndexMov];
+    // read from the    sensor:
+    readingsx[readIndex] = analogRead(acelx);
+    readingsy[readIndex] = analogRead(acely);
+    readingsMov[readIndexMov] = movement;
+    // add the reading to the total:
+    totalx = totalx + readingsx[readIndex];
+    totaly = totaly + readingsy[readIndex];
+    totalMov = totalMov + readingsMov[readIndexMov];
+    // advance to the next position in the array:
+    readIndex = readIndex + 1;
+    readIndexMov = readIndexMov + 1;
+
+    // if we're at the end of the array...
+    if (readIndex >= numReadings) {
+      // ...wrap around to the beginning:
+      readIndex = 0;
+      /*Serial. print("y");
+      Serial.println(averagey);
+      Serial. print("x");
+      Serial.println(averagex);*/
+      averagex = totalx / numReadings;
+      averagey = totaly / numReadings;
+      if ((abs( averagex - xstaticval) > 5) || (abs(averagey - ystaticval) > 5)) {
+        movement = 1;
+      } else {
+        movement = 0;
+      }
+    }
+
+    if (readIndexMov >= numReadingsMov) {
+      readIndexMov = 0;
+      averageMov = totalMov / numReadingsMov;
+      if (averageMov > 0.5) {
+        lastbrushing = brushing;
+        brushing = 1;
+      } else {
+        lastbrushing = brushing;
+        brushing = 0;
+      }
+       Serial.print("B");
+       Serial.println(brushing);
+       Serial.print("LB");
+       Serial.println(lastbrushing);
+    }
+  }
+
+}
+
+```
 
