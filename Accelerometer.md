@@ -118,11 +118,13 @@ By testing the code a few times attaching the accelerometer to a toothbrush we h
       }
 ```
 
-But there is a problem by checking the movement comparing the read values to a established value, it changes depending on the position of the accelerometer and if it is not well fixed it changes. So we assign a value to the staticval in the setup in order to not have to change it everytime we .
+But there is a problem by checking the movement comparing the read values to a established value, it changes depending on the position of the accelerometer and if it is not well fixed it changes. So we assign a value to the staticval in the setup in order to not have to change it everytime we assemble the circuit.
 
 ```c
 xstaticval = analogRead(acelx);
- ystaticval = analogRead(acely);
+ystaticval = analogRead(acely);
 ```
 
-In order to get a more reliable input of the toothbrush movement we have decided to make an average of the movement input. Now we want to check if there is brushing movement so we have made an array where we keep the movement values (40) and make an average every time the array ends (we get the average value every 400 milliseconds: we read the analog input every 10 millis and the array has 40 numbers). 
+In order to get a more reliable input of the toothbrush movement we have decided to make an average of the movement input. Now we want to check if there is brushing movement so we have made an array where we keep the movement values (40) and make an average every time the array ends (we get the average value every 400 milliseconds: we read the analog input every 10 millis and the array has 40 numbers). If we get a value higher than 0.5 (we have read more than 20 --> movement = 1) we can say there is brushing movement, we change the brushing variable value to 1. 
+
+
