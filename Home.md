@@ -37,4 +37,6 @@ The project is divided into the following phases. First, the phase of ideation, 
 
 [Prototype](https://github.com/carlaespino/arduino-project/wiki/Prototype)
 
+[Usability](https://github.com/carlaespino/arduino-project/wiki/Usability)
+
 [**Conclusions**](https://github.com/carlaespino/arduino-project/wiki/Conclusions)
