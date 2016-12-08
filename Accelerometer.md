@@ -22,7 +22,7 @@ We have tried reading the accelerometer with a smoothing code in order to avoid 
   by Tom Igoe
   http://www.arduino.cc/en/Tutorial/Smoothing
   modified 6 Dec 2016
-  by Hans Lopez, Margalida Rius and Car
+  by Hans Lopez, Margalida Rius and Carla Espino
   This example code is in the public domain.
 
 
