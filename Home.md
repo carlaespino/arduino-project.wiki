@@ -35,4 +35,6 @@ The project is divided into the following phases. First, the phase of ideation, 
 
 **Implementation Phase**
 
+[Prototype](https://github.com/carlaespino/arduino-project/wiki/Prototype)
+
 [**Conclusions**](https://github.com/carlaespino/arduino-project/wiki/Conclusions)
