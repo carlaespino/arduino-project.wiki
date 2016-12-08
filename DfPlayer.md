@@ -6,7 +6,7 @@ Here you have an image from [this website](https://www.dfrobot.com/wiki/index.ph
 
 Here you can read one code that we tried which uses a dfplayer, a speaker and 3 buttons to play or pause the music and change to the previous or next song. We got downloaded this code from [this website](http://educ8s.tv/arduino-mp3-player/) which has a video tutorial that shows you how to wire every component used.
 
-```
+```c
 code from
 http://educ8s.tv/arduino-mp3-player/
 
