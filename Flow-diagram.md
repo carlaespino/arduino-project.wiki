@@ -6,6 +6,3 @@ This is our final flow diagram, made after we have done some changes to our code
 
 
 ![Flow Diagram](https://github.com/carlaespino/arduino-project/blob/master/flowdiagram_3.jpg)
-
-
-![Diagram](https://github.com/carlaespino/arduino-project/blob/master/flowdiagram.png)
