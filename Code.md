@@ -111,8 +111,7 @@ void setup() {
   delay(1000);
   digitalWrite(motorPin, LOW);
   delay(5000);
-  //possem un for perque els primers 2 o 3 valors sol donar nombres fora de lloc.
-}
+ }
 
 void loop() {
 
@@ -236,7 +235,7 @@ void ReadAccel() {
 
 void Brushing() {
 
-  // si han passat 15 minuts desde lultim inici i no es respatlla com a castic quan la mare ho vegi es respatllara 2 minuts
+  // if it has been 15 minutes since the last start and the kid doesn't brush...
   if ((millis() - start) == m15) {
     state = 2;
     start = 0;
@@ -245,14 +244,14 @@ void Brushing() {
     timenotcleanning = 0;
     arranque = 0;
   }
-  //començem a respatllarnos, o ara, o un altre cop avans de que hagin passat 15 minuts desde l'ultim inici
+  //if start brushing movement
   if (brushing == 1 && lastbrushing == 0) {
     //primer inici
     mp3_play(2);
     if (start == 0) {
       firststart = millis();
     }
-    //guardem el temps que no s'ha respatllat
+    //we save the millis() that the kid hasn't brushed his teeth
     if (finish > 0) {
       timenotcleanning = (finish - start) + timenotcleanning;
       //Serial.println(timenotcleanning);
