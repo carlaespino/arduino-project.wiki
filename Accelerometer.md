@@ -105,10 +105,14 @@ In order to understand better the structure of this code we have drawn a diagram
 
 ![Average](https://github.com/carlaespino/arduino-project/blob/3130ebbb4a637079c2434ea0632fd1ae9040a0bf/roda.jpg)
 
+###Connection Diagram
 
 ![Accelerometer Connection Diagram](https://github.com/carlaespino/arduino-project/blob/master/esquemas/accelerometer.png)
 
+###Check movement code
+
 By testing the code a few times attaching the accelerometer to a toothbrush we have decided to dismiss the z axis input and just use the x and y axis data to check its movement. Also we have added a function to check the movement by establishing a "static" value for each axis and comparing it to the average value of each axis every 100 milliseconds (when the array gets to the end). If the read value (already smoothed) is outside the established range we change the movement value to 1 (there is movement) if not we assign to the movement variable a value of 0 (the toothbrush is not moving).
+
 
 ```c
  if ((abs( averagex - xstaticval) > 5) || (abs(averagey - ystaticval) > 5)) {
@@ -118,12 +122,16 @@ By testing the code a few times attaching the accelerometer to a toothbrush we h
       }
 ```
 
+###Save the static value
+
 But there is a problem by checking the movement comparing the read values to a established value, it changes depending on the position of the accelerometer and if it is not well fixed it changes. So we assign a value to the staticval in the setup in order to not have to change it everytime we assemble the circuit.
 
 ```c
 xstaticval = analogRead(acelx);
 ystaticval = analogRead(acely);
 ```
+
+###Check brushing movement 
 
 In order to get a more reliable input of the toothbrush movement we have decided to make an average of the movement input. Now we want to check if there is brushing movement so we have made an array where we keep the movement values (40) and make an average every time the array ends (we get the average value every 400 milliseconds: we read the analog input every 10 millis and the array has 40 numbers). If we get a value higher than 0.5 (we have read more than 20 --> movement = 1) we can say there is brushing movement, we change the brushing variable value to 1. 
 
@@ -186,3 +194,5 @@ void ReadAccel() {
 Here's a diagram that explains the readaccel() function.
 
 ![Readaccel() Diagram](https://github.com/carlaespino/arduino-project/blob/master/esquemas/averagetotal.png)
+
+###Read acceleration code
