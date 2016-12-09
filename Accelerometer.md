@@ -136,6 +136,21 @@ ystaticval = analogRead(acely);
 In order to get a more reliable input of the toothbrush movement we have decided to make an average of the movement input. Now we want to check if there is brushing movement so we have made an array where we keep the movement values (40) and make an average every time the array ends (we get the average value every 400 milliseconds: we read the analog input every 10 millis and the array has 40 numbers). If we get a value higher than 0.5 (we have read more than 20 --> movement = 1) we can say there is brushing movement, we change the brushing variable value to 1. 
 
 ```c
+int acelx = A3;  //the pin where we connect the analog read from the x axis of the accelerometer
+int acely = A2;  //the pin where we connect the analog read from the y axis of the accelerometer
+int xstaticval = 338;   //the value of the x axis when the toothbrush is still
+int ystaticval = 338;   // the value of the y axis when the toothbrush is still
+
+void setup(){
+  for (int thisReading = 0; thisReading < numReadings; thisReading++) {
+    readingsx[thisReading] = 0;
+    readingsy[thisReading] = 0;
+  }
+  for (int thisReading = 0; thisReading < numReadingsMov; thisReading++) {
+    readingsMov[thisReading] = 0;
+  }
+}
+void loop(){
 void ReadAccel() {
   if (millis () % 10 == 0) {
     // subtract the last reading:
@@ -188,6 +203,7 @@ void ReadAccel() {
     }
   }
 
+}
 }
 
 ```
