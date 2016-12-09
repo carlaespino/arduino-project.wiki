@@ -195,4 +195,4 @@ Here's a diagram that explains the readaccel() function.
 
 ![Readaccel() Diagram](https://github.com/carlaespino/arduino-project/blob/master/esquemas/averagetotal.png)
 
-###Read acceleration code
+
