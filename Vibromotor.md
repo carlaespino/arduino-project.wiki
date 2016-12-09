@@ -1,3 +1,5 @@
+Here you can see the code we used to test the vibromotor. It works like a led.
+
 ```c
 /*
   Vibrate
