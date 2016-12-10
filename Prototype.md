@@ -1,3 +1,4 @@
+Here you can see a photo of Tomabrush circuit built on the protoboard before adapting it to the product dimentions.
 ![Photo](https://github.com/carlaespino/arduino-project/blob/a16ed87aa6ae4cc796c08a0880c1a7a3a8481720/IMG_20161209_160958petita.jpg)
 
 
