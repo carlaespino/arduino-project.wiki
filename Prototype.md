@@ -1,5 +1,5 @@
 Here you can see a photo of Tomabrush circuit built on the protoboard before adapting it to the product dimentions.
 ![Photo](https://github.com/carlaespino/arduino-project/blob/a16ed87aa6ae4cc796c08a0880c1a7a3a8481720/IMG_20161209_160958petita.jpg)
 
-
+In this second photo you can see the welded circuit. In this case, this is the final circuit which will be placed on the Tomabrush prototype.
 ![Photo](https://github.com/carlaespino/arduino-project/blob/83cb1173f3ae55ea14d0e0a563cf067e3a222f27/IMG_20161209_192027petita.jpg)
