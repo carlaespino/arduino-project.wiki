@@ -1,3 +1,4 @@
+Here we have uploaded the final code of our project and also the connection diagram.
 ```c
 /*TomaBrush
   Reads the movement of an accelerometer incorporated in a toothbrush and gives feedback.
@@ -25,7 +26,6 @@ SoftwareSerial mySerial(5, 6); // RX, TX
 
 const int led1 = 8; //yellow led
 const int led2 = 9;  //red led
-const int motorPin = 3; //vibration motor transistor connected to pin 3
 int state = 0; // happy 0 , neutral 1, angry 2
 int laststate = 0;
 
@@ -79,7 +79,6 @@ void setup() {
 
   pinMode(led1, OUTPUT);
   pinMode(led2, OUTPUT);
-  pinMode(motorPin, OUTPUT);
 
   Serial.begin (9600);
   mySerial.begin (9600);
@@ -165,13 +164,8 @@ void Changestate() {
     digitalWrite(led2, HIGH);
     digitalWrite(led1, LOW);
     //claims for attention every hour and vibrates
-    if (millis() % (m2 / 2) == 0) {
-      digitalWrite (motorPin, HIGH); //vibrate
-      delay (2500); //during this time
-      digitalWrite (motorPin, LOW); //stop
-    }
   }
-}
+}//changestate
 
 //--------------READ ACCELEROMETER--------------//
 
