@@ -31,7 +31,6 @@ int laststate = 0;
 
 int arranque = 0;
 
-
 unsigned long firststart = 0; //the start brushing millis for the first time
 unsigned long start = 0; //start brushing millis
 unsigned long finish = 0; //stop brushing millis
@@ -73,7 +72,6 @@ float averageMov = 0;
 
 int acelx = A4;  //the pin where we connect the analog read from the x axis of the accelerometer
 int acely = A3;  //the pin where we connect the analog read from the y axis of the accelerometer
-
 
 void setup() {
 
