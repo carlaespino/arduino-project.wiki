@@ -1,3 +1,5 @@
+###Code
+
 Here we have uploaded the final code of our project and also the connection diagram.
 ```c
 /*TomaBrush
@@ -284,5 +286,8 @@ void Brushing() {
 
 ```
 
+###Connection Diagram
+
+This connection diagram shows how to connect all the circuit components (DfPlayer Mini mp3, Speaker, Accelerometer, Arduino Nano and 2 leds) for the code showed before.
 
 ![Circuit] (https://github.com/carlaespino/arduino-project/blob/339bc4b06bc39a03939172d869fc4c83f09e09cc/circuit_ultim.jpg)
