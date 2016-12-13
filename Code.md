@@ -106,9 +106,6 @@ void setup() {
   digitalWrite(led2, HIGH);
   delay(1000);
   digitalWrite(led2, LOW);
-  digitalWrite(motorPin, HIGH);
-  delay(1000);
-  digitalWrite(motorPin, LOW);
   delay(5000);
  }
 
