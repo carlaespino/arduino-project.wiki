@@ -143,7 +143,7 @@ In order to include the library in your code you just have to do it going to pro
 You have to create a folder named "mp3" and save the files with this codification "0001.mp3", "0002.mp3", etc.
 
 ##### Connection Diagram
-fritzingg
+![Connection Diagram Df Player](https://github.com/carlaespino/arduino-project/blob/master/esquemas/dfplayercircuit.jpg)
 
 ##### Library functions
 
