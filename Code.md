@@ -285,4 +285,4 @@ void Brushing() {
 ```
 
 
-[Circuit] (https://github.com/carlaespino/arduino-project/blob/339bc4b06bc39a03939172d869fc4c83f09e09cc/circuit_ultim.jpg)
+![Circuit] (https://github.com/carlaespino/arduino-project/blob/339bc4b06bc39a03939172d869fc4c83f09e09cc/circuit_ultim.jpg)
