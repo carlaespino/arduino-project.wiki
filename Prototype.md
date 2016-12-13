@@ -9,4 +9,11 @@ In this second photo you can see the welded circuit. In this case, this is the f
 
 ###Final Prototype
 
-![Photo](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img1.jpg)
+![Photo1](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img1.jpg)
+
+![Photo2](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img2.jpg)
+
+![Photo3](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img3.jpg)
+
+![Photo3](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img4.jpg)
+
