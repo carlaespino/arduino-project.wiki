@@ -29,3 +29,5 @@ void loop() {
   digitalWrite (motorPin, LOW); // vibration off
   delay (5000); //wait 5 seconds
 ```
+
+We have decided not to add the vibromotor to the final code, we would add it in the future to improve the product.
