@@ -7,6 +7,12 @@ In this second photo you can see the welded circuit. In this case, this is the f
 
 ![Photo](https://github.com/carlaespino/arduino-project/blob/83cb1173f3ae55ea14d0e0a563cf067e3a222f27/IMG_20161209_192027petita.jpg)
 
+### First Prototype
+
+[Prototype](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto01.jpg)
+
+[Prototype](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto02)
+
 ###Final Prototype
 
 ![Photo2](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img2.jpg)
