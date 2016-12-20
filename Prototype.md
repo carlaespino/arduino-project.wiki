@@ -9,9 +9,9 @@ In this second photo you can see the welded circuit. In this case, this is the f
 
 ### First Prototype
 
-[Prototype](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto01.jpg)
+![Prototype](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto01.jpg)
 
-[Prototype](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto02)
+![Prototype](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto02)
 
 ###Final Prototype
 
