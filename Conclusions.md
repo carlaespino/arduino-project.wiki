@@ -1,3 +1,11 @@
 With this project we have had the opportunity to apply the knowledge acquired on the subject in a real product. Once we have developed the project we have reached several conclusions.
 First, we have seen that Arduino offers many possibilities: with a simple, clear programming environment Arduino Software can be used by beginners and advanced users. Moreover, being based on the Processing programming it has been easier to understand than it had been with a totally unknown environment.
 Secondly, the philosophy behind the platform causes the existence of lots of information on the Internet: Arduino software is published as open source tools and the language can be expanded through libraries. Numerous blogs and websites give information and help when you requested it, and it is very common to find the solution of your problems because others already have them and have asked for help.
+
+This github, besides containing all the evolution of the project, also contains the progress of its members. All of them started working without any knowledge about Arduino. That, in addition to making the project costly, allowed for greater freedom and creativity in the section of ideation, at the beginning of everything. After raising the idea, basic notions of Arduino were given by Raul Nieves. Thanks to this it was possible to understand how the programming worked and an outline was made on what the programming had to do.
+
+At this point the search for the accessories that had to be incorporated to the plate was carried out. The purchase was made online and this led to a set of problems that delayed the correct evolution of the project.
+
+Once the components were received, codes were searched in forums and blogs that made the accelerator analyze, or work on the mp-3 player. Analyzing these codes were modified to be able to be coupled to the main code, so that they correctly perform their function in the project.
+
+Separately, everything worked correctly and was when you put everything together, when the functions were not performed correctly. All the members of the group worked hard to get it out, but always, with Professor Raul Nieves collaborating. At the end the project could be delivered within the established deadline of 12 weeks, functioning properly. The functions of the code have been explained in another section.
