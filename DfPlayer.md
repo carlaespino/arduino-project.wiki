@@ -146,6 +146,7 @@ You have to create a folder named "mp3" and save the files with this codificatio
 ![Connection Diagram Df Player](https://github.com/carlaespino/arduino-project/blob/master/esquemas/dfplayercircuit.jpg)
 
 ##### Library functions
+Here you can see some of the functions that this library offers.
 
 ```c
    mp3_play ();		//start play
@@ -169,3 +170,6 @@ You have to create a folder named "mp3" and save the files with this codificatio
    void mp3_random_play ();
 
 ```
+
+In our code we have only used few of the functions that this library offers. 
+First of all, the function mp3_play(); that lets you play the song that you want to by writing the number of the song file (if it is called "0001" you have to write mp3_play(1);). Also we have used the mp3_stop(); function in order to stop the mp3 before its end. Finally, in order to establish the volume of the speaker, we have used the mp3_set_volume(number); in the setup because we want the same volume all the time; The value has to stay between 0 and 30.
