@@ -15,9 +15,9 @@ In this second photo you can see the welded circuit. In this case, this is the f
 
 ###Final Prototype
 
-![Photo2](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img2.jpg)
+![Photo2](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto01.jpeg)
 
-![Photo3](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img3.jpg)
+![Photo3](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto02.jpeg)
 
-![Photo3](https://github.com/carlaespino/arduino-project/blob/1c977948e1c06b513b4aa8f99af293db97feee8c/img4.jpg)
+![Photo3](https://github.com/carlaespino/arduino-project/blob/master/prototype/proto03.jpeg)
 
