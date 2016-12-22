@@ -41,7 +41,7 @@ The project is divided into the following phases. First, the phase of ideation, 
 
 [Video](https://github.com/carlaespino/arduino-project/wiki/Video)
 
-[**Future improvements**](https://github.com/carlaespino/arduino-project/wiki/futureimprovements)
+[**Future improvements**](https://github.com/carlaespino/arduino-project/wiki/Future-improvements)
 
 [**License**](https://github.com/carlaespino/arduino-project/wiki/license)
 
